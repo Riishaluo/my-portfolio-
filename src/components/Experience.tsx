@@ -22,7 +22,7 @@ interface Job {
 const jobData: Job[] = [
   {
     id: "glidix",
-    role: "Full Stack / Frontend Developer",
+    role: "Full Stack",
     company: "Glidix Technologies",
     period: "Present · Kerala, India",
     location: "Kerala, India",
